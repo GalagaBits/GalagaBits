@@ -11,20 +11,17 @@ I come from an astrophysics background (B.S. Astrophysics, University of Florida
 
 ## Featured Projects
 
-### [JWST FGS Spelunker](https://github.com/GalagaBits/JWST-FGS-Spelunker) · 7 citations · ![Stars](https://img.shields.io/github/stars/GalagaBits/JWST-FGS-Spelunker?style=flat) · [Presentation](https://www.youtube.com/watch?v=A_DknscXKdg)
-Open-source, peer-reviewed Python package (PyPI) that retrieves time series from JWST's Fine Guidance Sensor in one line of code and flags spacecraft anomalies, such as mirror tilt events, against engineering telemetry.
+### [JWST FGS Spelunker](https://github.com/GalagaBits/JWST-FGS-Spelunker) · 7 citations · ![Stars](https://img.shields.io/github/stars/GalagaBits/JWST-FGS-Spelunker?style=flat) · [Presentation Video](https://www.youtube.com/watch?v=A_DknscXKdg)
+Replaces manual archive searches with one line of Python: Spelunker downloads JWST guide-star data for any program and flags spacecraft anomalies such as mirror tilt events, using Ray parallelization to fit 177,062 sensor frames 3.3x faster (147 s down to 45 s). Peer-reviewed in JOSS, with GitHub Actions CI that runs on every push.
 
 ### [SamRFI](https://github.com/preshanth/SAM-RFI) · ![Stars](https://img.shields.io/github/stars/preshanth/SAM-RFI?style=flat)
-AI pipeline that fine-tunes Meta's Segment Anything Model to flag radio-frequency interference in radio telescope data automatically.
+Automates radio-interference flagging that normally needs hand-tuned algorithms: an AI pipeline, built with GitHub Copilot for select functions, that fine-tunes Meta's Segment Anything Model on NVIDIA GPUs and writes flags directly back to radio telescope data, cutting leftover interference by up to 91%. A synthetic-data generator and automated statistical labels take the place of hand-labeled training data.
 
-### [ngEHT Core-Shift Simulations](https://github.com/GalagaBits/ngeht_simulations) · ![Stars](https://img.shields.io/github/stars/GalagaBits/ngeht_simulations?style=flat) · [Presentation](https://www.youtube.com/watch?v=KEY2qXqdDBA)
-Monte Carlo simulation study from my Harvard Black Hole Initiative internship comparing antenna configurations for locating black holes with jet emission.
+### [ngEHT Core-Shift Simulations](https://github.com/GalagaBits/ngeht_simulations)  · [Presentation Video](https://www.youtube.com/watch?v=KEY2qXqdDBA)
+A Monte Carlo simulation study written in Python (500 runs per configuration) from my Harvard Black Hole Initiative internship that determined which 3–7 antenna configurations of the next-generation Event Horizon Telescope can precisely locate black holes, showing that 7 antennas over a full day reach under 0.4 microarcseconds of uncertainty, about 5% of the smallest expected shift.
 
 ### [iFITS](https://github.com/GalagaBits/iFITS) · ![Stars](https://img.shields.io/github/stars/GalagaBits/iFITS?style=flat)
-FITS image viewer for iPhone and iPad, built with Swift, SwiftUI, and Metal, released on the App Store 16 days after the first commit.
-
-### Home Lab and Sensor Network
-A Proxmox server running Home Assistant, TrueNAS, and Linux that collects live data from ESP32 sensor nodes I programmed in ESPHome over Zigbee, Thread, and Wi-Fi. Also built a 100 W off-grid solar system with energy monitoring that powers a greenhouse fan and an air-quality sensor.
+Went from first commit to the App Store in 28 days by orchestrating AI coding agents (Claude and Xcode's coding assistant): an independently built Swift and Metal app with GPU rendering, data cube playback, spectrum extraction, DS9-compatible regions and statistics, and AR views of data cubes, so students and researchers can explore telescope data on an iPad without a computer.
 
 ---
 
