@@ -11,10 +11,10 @@ I come from an astrophysics background (B.S. Astrophysics, University of Florida
 
 ## Featured Projects
 
-### [JWST FGS Spelunker](https://github.com/GalagaBits/JWST-FGS-Spelunker) · 7 citations · ![Stars](https://img.shields.io/github/stars/GalagaBits/JWST-FGS-Spelunker?style=flat) · [Presentation Video](https://www.youtube.com/watch?v=A_DknscXKdg)
+### [JWST FGS Spelunker](https://github.com/GalagaBits/JWST-FGS-Spelunker) · 8 citations · ![Stars](https://img.shields.io/github/stars/GalagaBits/JWST-FGS-Spelunker?style=flat) · [Presentation Video](https://www.youtube.com/watch?v=A_DknscXKdg)
 Replaces manual archive searches with one line of Python: Spelunker downloads JWST guide-star data for any program and flags spacecraft anomalies such as mirror tilt events, using Ray parallelization to fit 177,062 sensor frames 3.3x faster (147 s down to 45 s). Peer-reviewed in JOSS, with GitHub Actions CI that runs on every push.
 
-### [SamRFI](https://github.com/preshanth/SAM-RFI) · ![Stars](https://img.shields.io/github/stars/preshanth/SAM-RFI?style=flat)
+### [SamRFI](https://github.com/preshanth/SAM-RFI)  · 5 citations · ![Stars](https://img.shields.io/github/stars/preshanth/SAM-RFI?style=flat)
 Automates radio-interference flagging that normally needs hand-tuned algorithms: an AI pipeline, built with GitHub Copilot for select functions, that fine-tunes Meta's Segment Anything Model on NVIDIA GPUs and writes flags directly back to radio telescope data, cutting leftover interference by up to 91%. A synthetic-data generator and automated statistical labels take the place of hand-labeled training data.
 
 ### [ngEHT Core-Shift Simulations](https://github.com/GalagaBits/ngeht_simulations)  · [Presentation Video](https://www.youtube.com/watch?v=KEY2qXqdDBA)
